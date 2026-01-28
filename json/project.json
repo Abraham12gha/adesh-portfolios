@@ -1,0 +1,86 @@
+{
+  "categories": [
+    {
+      "title": "3D Blender Projects",
+      "projects": [
+        {
+          "title": "White Clock",
+          "category": "3D Blender Design",
+          "thumb": "images/folio/ClockWhite.jpg",
+          "image": "images/folio/ClockWhite.jpg",
+          "description": "Minimal white clock modeled in Blender.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Isometric House",
+          "category": "3D Blender Design",
+          "thumb": "images/folio/IsometricHouse.jpg",
+          "image": "images/folio/IsometricHouse.jpg",
+          "description": "Isometric house environment design in Blender.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Spray Design",
+          "category": "3D Blender Design",
+          "thumb": "images/folio/Spray.jpg",
+          "image": "images/folio/Spray.jpg",
+          "description": "3D spray bottle product visualization.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Club Soda Ad",
+          "category": "Video Editing",
+          "thumb": "images/folio/clubsoda.jpg",
+          "image": "images/folio/clubsoda.jpg",
+          "description": "Commercial-style video edit for Club Soda beverage.",
+          "link": "https://www.behance.net/"
+        }
+      ]
+    },
+    {
+      "title": "Video Editing Projects",
+      "projects": [
+        {
+          "title": "Dark and Light",
+          "category": "Video Editing",
+          "thumb": "images/folio/dark-light.JPG",
+          "image": "images/folio/Dark And light.mp4",
+          "description": "3D animation exploring contrast between dark and light elements.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Cosmetics Product Animation",
+          "category": "Video Editing",
+          "thumb": "images/folio/lipstic.jpg",
+          "image": "images/folio/YTDown.com_YouTube_Cosmetic-Lipstick-Product-Animation-2023_Media_t8xvbFiDZjM_001_1080p.mp4",
+          "description": "3D cosmetic lipstick product animation.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Hair Oil Product",
+          "category": "Video Editing",
+          "thumb": "images/folio/hairOil-photo.jpg",
+          "image": "images/folio/hair Oil.mp4",
+          "description": "Hair oil product animation and visualization.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Geometery Art",
+          "category": "Blender Design",
+          "thumb": "images/folio/Geometrynew-photo.jpg",
+          "image": "images/folio/Geometrynew.mp4",
+          "description": "3D woodcraft design and modeling.",
+          "link": "https://www.behance.net/"
+        },
+        {
+          "title": "Particle Animation",
+          "category": "Blender Design",
+          "thumb": "images/folio/particlenew-photo.jpg",
+          "image": "images/folio/particlenew.mp4",
+          "description": "3D woodcraft design and modeling.",
+          "link": "https://www.behance.net/"
+        }
+      ]
+    }
+  ]
+}
